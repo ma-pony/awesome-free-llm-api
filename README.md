@@ -364,3 +364,10 @@ This list mirrors the [FreeLLMAPI catalog](https://freellmapi.io/en) as of **202
 | GLM-4.6V-Flash | [Zhipu BigModel](https://www.bigmodel.cn) | Multimodal | Ongoing free tier | Official free multimodal model; usage is subject to platform rate limits | [Get access](https://bigmodel.cn/usercenter/proj-mgmt/apikeys) · [Docs](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash) |
 | GLM-4.7-Flash | [Zhipu BigModel](https://www.bigmodel.cn) | Text generation | Ongoing free tier | Official free model; usage is subject to platform rate limits | [Get access](https://bigmodel.cn/usercenter/proj-mgmt/apikeys) · [Docs](https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash) |
 | GLM-4V-Flash | [Zhipu BigModel](https://www.bigmodel.cn) | Multimodal | Ongoing free tier | Official free image-understanding model; usage is subject to platform rate limits | [Get access](https://bigmodel.cn/usercenter/proj-mgmt/apikeys) · [Docs](https://docs.bigmodel.cn/cn/guide/models/free/glm-4v-flash) |
+
+### Additional routes checked after the snapshot
+
+| Model | Provider | Model types | Free access | Quota / eligibility | Links |
+| --- | --- | --- | --- | --- | --- |
+| DeepSeek V4.1 Flash (`deepseek-v4.1-flash:free`) | [Vitrie](https://vitrie.com.tr/) | Text generation | Ongoing free tier | Account required, no card. Shared capacity, variable rate limits. Checked 2026-12-16. | [Get access](https://vitrie.com.tr/setup) · [Models](https://vitrie.com.tr/square) · [Docs](https://vitrie.com.tr/free-ai-api) |
+| ERNIE 5.5 Flash (`ernie-5.5-flash-free`) | [Vitrie](https://vitrie.com.tr/) | Text generation | Ongoing free tier | Account required, no card. Shared capacity, variable rate limits. Checked 2026-12-16. | [Get access](https://vitrie.com.tr/setup) · [Models](https://vitrie.com.tr/square) · [Docs](https://vitrie.com.tr/free-ai-api) |
