@@ -76,6 +76,7 @@ This list mirrors the [FreeLLMAPI catalog](https://freellmapi.io/en) as of **202
 
 | Provider | Models | Model types | Directory |
 | --- | ---: | --- | --- |
+| [AzYun](https://www.azyun.com) | 1 | Text generation | [Get access](https://www.azyun.com) |
 | [Cerebras](https://cerebras.ai) | 3 | Text generation | [Browse models](https://freellmapi.io/en/providers/cerebras) |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | 27 | Multimodal, Text generation | [Browse models](https://freellmapi.io/en/providers/cloudflare-workers-ai) |
 | [Cohere](https://cohere.com) | 11 | Multimodal, Text generation | [Browse models](https://freellmapi.io/en/providers/cohere) |
@@ -102,6 +103,7 @@ This list mirrors the [FreeLLMAPI catalog](https://freellmapi.io/en) as of **202
 
 | Model | Provider | Model types | Free access | Quota / eligibility | Links |
 | --- | --- | --- | --- | --- | --- |
+| AzYun unified gateway (OpenAI, Claude, Gemini models) | [AzYun](https://www.azyun.com) | Text generation | Trial / credits | $0.10 one-time trial credit (one-time signup credit); no recurring free tier; pay-as-you-go thereafter at official price x1.5 via one standard API protocol | [Get access](https://www.azyun.com) · [Provider](https://www.azyun.com) |
 | gpt-oss-120b | [Cerebras](https://cerebras.ai) | Text generation | Ongoing free tier | 30 requests/minute; 60,000 tokens/minute; 900 requests/hour; 1,000,000 tokens/hour; 14,400 requests/day; 1,000,000 tokens/day (docs) | [Get access](https://cloud.cerebras.ai) · [Docs](https://github.com/cheahjs/free-llm-api-resources) |
 | Llama 3.1 8B | [Cerebras](https://cerebras.ai) | Text generation | Ongoing free tier | 30 requests/minute; 60,000 tokens/minute; 900 requests/hour; 1,000,000 tokens/hour; 14,400 requests/day; 1,000,000 tokens/day (docs) | [Get access](https://cloud.cerebras.ai) · [Docs](https://github.com/cheahjs/free-llm-api-resources) |
 | Qwen 3 32B | [Cerebras](https://cerebras.ai) | Text generation | Ongoing free tier | Free tier ~30 req/min, ~1M tokens/day (docs) | [Get access](https://cloud.cerebras.ai) · [Docs](https://inference-docs.cerebras.ai/support/pricing) |
